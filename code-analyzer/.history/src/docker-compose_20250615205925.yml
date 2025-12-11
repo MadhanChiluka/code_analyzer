@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  neo4j:
+    image: neo4j:5.19.0
+    container_name: codeintel-neo4j
+    ports:
+      - "7474:7474"     # Web UI
+      - "7687:7687"     # Bolt protocol
+    environment:
+      NEO4J_AUTH: neo4j/test   # <username>/<password>
+      NEO4J_PLUGINS: '["apoc", "n10s"]'
+    volumes:
+      - ./data/neo4j:/data
+      - ./data/logs:/logs
+    restart: always

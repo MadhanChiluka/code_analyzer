@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Code Insight - Analyze Project</title>
+</head>
+<body>
+    <h2>Analyze a GitHub Project</h2>
+    <form action="/analyze" method="post">
+        <input type="text" name="repoUrl" placeholder="Enter GitHub URL" style="width: 400px;" required>
+        <button type="submit">Analyze</button>
+    </form>
+</body>
+</html>

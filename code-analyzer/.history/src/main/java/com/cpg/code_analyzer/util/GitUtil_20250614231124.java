@@ -1,0 +1,14 @@
+package com.cpg.code_analyzer.util;
+
+import java.io.File;
+
+import org.eclipse.jgit.util.FileUtils;
+
+public class GitUtil {
+    public static File cloneRepo(String url, String targetDir) {
+        File dir = new File(targetDir);
+        if (dir.exists()) {
+            FileUtils.delete(dir);
+        }
+    }
+}
